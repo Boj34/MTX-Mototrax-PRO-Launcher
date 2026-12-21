@@ -67,4 +67,6 @@ Use a fresh output folder for each version. Upload the generated files to the co
 
 ## Credits and feedback
 
+Special thanks to EzAlmnat, Shaalek and Abraao Borges for their contributions to MTXPRO plus many others in the MTX Modding discord server.
+
 Thanks for playing MTXPRO. Please include your launcher version, installed data version and relevant log lines when reporting an issue.
