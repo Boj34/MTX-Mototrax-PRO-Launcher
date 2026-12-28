@@ -46,20 +46,6 @@ Check `launcher.log` beside the launcher. Close the launcher before reopening it
 **Will Repair change my mods?**  
 Repair can replace modified files inside `data` with files from the full package. Back up any custom edits first. The updater targets `data`; the separate `Save` folder is outside its update scope.
 
-## Publishing updates
-
-The release contains `latest.json` and `data.zip`. The launcher reads the manifest URL from `launcher-config.json`. Release notes shown in the launcher come from the manifest’s `notes` field.
-
-Example from PowerShell, with paths adjusted to your machine
-
-```powershell
-.\Publish-MTXUpdate.ps1 `
-  -DataDirectory "C:\Game\data" `
-  -Version "1.0.2" `
-  -ReleaseBaseUrl "https://github.com/Boj34/MTX-Mototrax-PRO-Launcher/releases/download/MTXPRO" `
-  -OutputDirectory "C:\MTX-Publish\1.0.2" `
-  -Notes "Describe the changes in this update."
-```
 
 ## Credits and feedback
 
