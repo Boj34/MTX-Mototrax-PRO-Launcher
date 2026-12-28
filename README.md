@@ -50,8 +50,6 @@ Repair can replace modified files inside `data` with files from the full package
 
 The release contains `latest.json` and `data.zip`. The launcher reads the manifest URL from `launcher-config.json`. Release notes shown in the launcher come from the manifest’s `notes` field.
 
-Use `Publish-MTXUpdate.ps1` from the launcher ZIP to generate a full package and manifest. Supply `-PreviousDataDirectory` and `-PreviousVersion` to generate a patch for a specific previous version. Upload the generated patch ZIP alongside the full package and manifest. Patches include new and changed files; obsolete files are left in place.
-
 Example from PowerShell, with paths adjusted to your machine
 
 ```powershell
@@ -62,8 +60,6 @@ Example from PowerShell, with paths adjusted to your machine
   -OutputDirectory "C:\MTX-Publish\1.0.2" `
   -Notes "Describe the changes in this update."
 ```
-
-Use a fresh output folder for each version. Upload the generated files to the configured release, keeping the manifest and package URLs consistent.
 
 ## Credits and feedback
 
